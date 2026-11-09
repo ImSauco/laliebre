@@ -17,11 +17,20 @@ const MARATHON_PACKS_2027 = Object.freeze([
   { id: 'nueva-york', city: 'Nueva York', group: 'majors', date: '2027-11-07', source: 'https://prod.nyrr.org/tcsnycmarathon/home' }
 ]);
 
-function packDeadline(pack) {
+function packPreparationStart(pack) {
   if (!pack.date) return null;
-  const [year, month] = pack.date.split('-').map(Number);
-  // March race -> 25 December of the previous year; Jan–Mar preparation.
-  return new Date(Date.UTC(year, month - 4, 25)).toISOString().slice(0, 10);
+  const [year, month, day] = pack.date.split('-').map(Number);
+  // Three calendar months before race day; clamp to the target month's last day.
+  const lastDay = new Date(Date.UTC(year, month - 3, 0)).getUTCDate();
+  return new Date(Date.UTC(year, month - 4, Math.min(day, lastDay))).toISOString().slice(0, 10);
+}
+
+function packDeadline(pack) {
+  const start = packPreparationStart(pack);
+  if (!start) return null;
+  const deadline = new Date(`${start}T12:00:00Z`);
+  deadline.setUTCDate(deadline.getUTCDate() - 5);
+  return deadline.toISOString().slice(0, 10);
 }
 
 function madridCalendarDay(now = new Date()) {

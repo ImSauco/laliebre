@@ -3,6 +3,16 @@
 -------------------------------------------------- */
 if (window.lucide) lucide.createIcons();
 
+const homeNavigation = document.querySelector('#main-nav:has(.nav-inner)');
+if (homeNavigation) {
+  const sizeNotification = () => {
+    document.documentElement.style.setProperty('--home-nav-height', `${homeNavigation.offsetHeight}px`);
+    document.documentElement.style.setProperty('--home-nav-width', `${homeNavigation.offsetWidth}px`);
+  };
+  sizeNotification();
+  new ResizeObserver(sizeNotification).observe(homeNavigation);
+}
+
 
 /* --------------------------------------------------
    2. Cursor personalizado

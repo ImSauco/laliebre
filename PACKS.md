@@ -1,8 +1,8 @@
 # Packs de maratón 2027
 
-Precio: 179,97 € en pago único por tres meses de preparación (59,99 €/mes equivalentes). Gestión de contratación y pago por email.
+Precio: 179,97 € en pago único por tres meses de preparación. Gestión de contratación y pago por email.
 
-La regla comercial sigue el ejemplo del propietario: carrera en marzo → preparación enero–marzo → cierre el 25 de diciembre anterior, incluido, en Europe/Madrid. Se usa el día 25 fijo; no se restan literalmente cinco días al inicio del mes.
+El inicio se calcula restando tres meses naturales a la fecha exacta de la carrera. Si ese día no existe en el mes de destino, se usa su último día. El plazo termina cinco días antes de ese inicio, incluido, en Europe/Madrid. Ejemplos: 7 de marzo de 2027 → inicio 7 de diciembre de 2026 → cierre 2 de diciembre de 2026; 29 de marzo de 2027 → inicio 29 de diciembre de 2026 → cierre 24 de diciembre de 2026. En carreras con dos jornadas se utiliza la primera como referencia para cubrir todo el evento.
 
 `packs-2027.js` reúne las fechas y enlaces oficiales consultados el 6 de noviembre de 2026. En Londres se incluyen las dos jornadas, 24 y 25 de abril. Ciudad del Cabo forma parte de los Majors de 2027 según https://www.worldmarathonmajors.com/cape-town-major .
 

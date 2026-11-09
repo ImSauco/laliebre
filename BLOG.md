@@ -1,6 +1,8 @@
 # Publicar en el blog
 
-El blog es estático: se edita en HTML y se publica junto al resto de la web. No hay panel de administración. `blog.html` muestra inicialmente un estado vacío para no presentar artículos de ejemplo como publicaciones reales.
+El blog es estático: se edita en HTML y se publica junto al resto de la web. No hay panel de administración. La primera entrada es `blog-material-para-empezar-a-correr.html`, preparada a partir del documento del autor el 9 de noviembre de 2026.
+
+Las fotografías de esta entrada están en `media/blog/`. Sus autores, licencias e instrucciones de sustitución están en `media/blog/CREDITOS.md`. Los comentarios `FOTO 1`, `FOTO 2` y `FOTO 3` permiten localizarlas en el HTML. El aviso de la portada enlaza a esta primera entrada.
 
 1. Copia `articulo-plantilla.html` con un nombre como `blog-mi-opinion.html` en la misma carpeta. Conserva la plantilla para futuras entradas.
 2. Cambia el `<title>`, la descripción, la categoría, el título visible, la introducción y el contenido. Sustituye «BORRADOR» por la categoría y añade la fecha real en un elemento `<time datetime="AAAA-MM-DD">`. Elimina `<meta name="robots" content="noindex">` cuando esté listo para publicarse.

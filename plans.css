@@ -71,3 +71,49 @@ body>.print-plan{display:none}.plan-days{display:none}.plan-print{display:inline
 .race-pack .btn-primary{margin-top:auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px 22px}
 @media(min-width:701px) and (max-width:1100px){.race-packs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.race-packs{grid-template-columns:minmax(0,1fr)}}
+
+/* Launch review: plans, cards and mobile reading. */
+.running-title,.trail-title{font-size:clamp(40px,6.3vw,88px);line-height:1.06}
+.running-title{margin-top:16px}
+.running-addition .services-header>p{color:#b3bdb6}
+.trail-heading{padding:var(--section-space) 0 32px;margin-bottom:24px}
+.trail-heading:before{inset-inline:calc(-1 * var(--page-gutter))}
+.trail-section .section-tag-text{letter-spacing:.14em}
+.trail-subtitle{margin:24px 0 16px}
+.trail-terrain{margin-top:24px}
+.tabs{flex-wrap:wrap}
+.tabs button{min-height:44px;font-size:16px}
+.tabs button[aria-pressed=true]{background:#8abf79;border-color:#8abf79;color:#102117}
+.goal-selector select{font-size:16px}
+.plan-summary,.plan-pace{font-size:15px;max-width:90ch}
+.table-scroll table{font-size:14px}
+.notes{font-size:14px;gap:24px}
+.inline{font-size:16px}
+.pricing{margin-top:40px;grid-auto-rows:auto}
+.pricing article{padding:clamp(24px,2.8vw,36px)}
+.pricing h3{font-size:clamp(28px,2.6vw,36px);line-height:1.2}
+.pricing .price{font-size:clamp(42px,4vw,56px);line-height:1.15;margin:24px 0}
+.pricing article>p:not(.price):not(.section-tag-text),.pricing ul{font-size:15px}
+.pricing .availability{font-size:12px}
+.race-pack{padding:clamp(24px,3vw,36px)}
+.race-pack h4{font-size:clamp(28px,3vw,38px)}
+.race-pack .race-pack-date,.race-pack .race-pack-closing{font-size:14px}
+.race-pack-source{font-size:14px}
+.race-pack .btn-primary{width:100%}
+.plan-month-navigation{gap:16px}
+.plan-month-navigation span{font-size:14px}
+@media(max-width:700px){
+ .plan-months .has-mobile-view{display:none}
+ .plan-months .plan-days{display:block}
+ .plan-days details{margin:0 0 12px;padding:16px}
+ .plan-days summary{min-height:44px;font-size:18px}
+ .plan-days p{font-size:15px}
+ .plan-month-navigation>button{flex:1 1 100%}
+ .plan-month-navigation>span{flex-basis:100%;text-align:center}
+ .goal-selector,.goal-selector label,.goal-selector select{width:100%;min-width:0}
+ .tabs button{flex:1 1 auto;padding:12px 16px}
+ .toolbar>span{font-size:12px}
+ .pricing{gap:32px}
+}
+
+.pricing .price .price-tax{display:block;margin:8px 0 0;font-size:13px;line-height:1.5}

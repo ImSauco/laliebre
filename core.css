@@ -2,3 +2,51 @@
 @page{size:A4;margin:12mm}
 .core-levels{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:28px;padding:20px;border:1px solid #476447;border-radius:12px}.core-levels legend{padding:0 8px;font:700 14px var(--font-accent);color:var(--accent)}.core-levels label{display:flex;align-items:center;gap:10px;cursor:pointer}.core-levels input{accent-color:var(--primary);width:18px;height:18px}#level-summary{margin-top:18px;font-weight:700}.core-page [hidden]{display:none!important}
 @media print{.core-page{background:#fff!important;color:#17281d!important;font-size:10pt}.core-page main{max-width:none;padding:0}.core-nav,.core-skip,.core-header,.core-guide,.core-technique,.core-closing,.core-page footer,.routine-actions{display:none!important}.routine{background:#fff!important;border:1px solid #a8b4a5!important;border-radius:0;padding:8mm;margin:0 0 8mm;break-inside:avoid;break-after:page}.routine:last-of-type{break-after:auto}.routine h2{font-size:26pt}.routine-number{font-size:45pt;color:#456846!important}.routine .section-tag-text,.routine-specs strong{color:#28573c!important}.routine-header p,.routine-specs,.routine-tip,.session-record,caption{color:#38483b!important}.routine-tip strong{color:#17281d}table{min-width:0;font-size:9pt}thead,.routine-trail thead{background:#edf0e8!important}th,td{padding:3mm 2mm;border-color:#bdc7b8!important}a{text-decoration:none!important;color:inherit!important}.core-table-wrap{overflow:visible}.routine-specs{margin:5mm 0}.session-record{margin:6mm 0}.print-brand{display:block;font:700 9pt var(--font-accent);color:#28573c;border-top:1px solid #bdc7b8;padding-top:4mm}.core-page[data-print-routine] .routine{display:none}.core-page[data-print-routine] .routine.print-selected{display:block;break-after:auto}}
+
+/* Launch review: exercise pages share the site's reading scale. */
+.core-page main{max-width:var(--content-width);padding:144px var(--page-gutter) 80px}
+.core-header h1{font-size:clamp(40px,6.3vw,88px);line-height:1.08;margin:24px 0}
+.core-header>p:not(.section-tag-text){font-size:17px;line-height:1.8}
+.core-guide{margin:32px 0;padding:24px;font-size:15px;line-height:1.8}
+.core-guide .btn-primary{margin-top:16px}
+.routine{padding:clamp(20px,3vw,40px);margin:40px 0 64px}
+.routine h2,.core-technique>h2{font-size:clamp(30px,4vw,48px);line-height:1.15}
+.core-table-wrap{border:1px solid #344139;border-radius:12px}
+.core-table-wrap table{font-size:14px}
+.core-table-wrap caption{padding:16px;font-size:14px}
+.routine-tip,.exercise-grid p{font-size:15px}
+.core-levels label{min-height:44px}
+.routine-actions>a,.routine-links>a{display:inline-flex;align-items:center;min-height:44px}
+.exercise-grid article{padding:clamp(20px,2.5vw,32px)}
+.exercise-grid h3{font-size:28px;line-height:1.25}
+.core-closing{padding-top:40px}
+.core-closing h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2}
+.core-nav nav{flex-wrap:wrap}
+@media(max-width:650px){
+ .core-page main{padding-top:120px;padding-bottom:64px}
+ .core-nav{gap:10px;padding:8px 12px!important}
+ .core-nav nav{gap:12px}
+ .core-nav .nav-logo img{width:34px;height:34px}
+ .core-nav .nav-logo{flex-shrink:0}
+ #main-nav.core-nav .btn-primary{padding:10px 12px;font-size:11px}
+ .core-table-wrap{margin-top:8px}
+ .core-tags{gap:8px}
+ .core-tags span{letter-spacing:.06em}
+ .core-levels{padding:16px;gap:8px 16px}
+ .session-record{font-size:12px;gap:16px}
+}
+@media print{
+ .core-page main{max-width:none;padding:0}
+ .core-table-wrap{border:0;border-radius:0}
+ .core-table-wrap table{font-size:9pt}
+ .routine{padding:8mm;margin:0 0 8mm}
+ .routine h2{font-size:26pt}
+ .routine-tip{font-size:10pt}
+}
+
+#main-nav.core-nav{width:max-content}
+.core-nav nav{flex-wrap:nowrap}
+
+.table-scroll-hint{display:none}
+@media(max-width:700px){.table-scroll-hint{display:block;font-size:14px;color:#b9c4ba;margin:16px 0 8px}}
+@media print{.table-scroll-hint{display:none!important}}
