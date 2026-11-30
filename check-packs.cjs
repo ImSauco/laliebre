@@ -32,7 +32,7 @@ assert.equal(evaluate('packAvailability({date:"2027-10-10"},new Date("2027-07-05
 const html = fs.readFileSync('index.html', 'utf8');
 for (const pack of evaluate('MARATHON_PACKS_2027')) {
   assert.ok(html.includes(`data-marathon-pack="${pack.id}"`));
-  assert.ok(html.includes(`contacto.html?pack=${pack.id}`));
+  assert.ok(html.includes(`contacto/?pack=${pack.id}`));
   if (pack.date) {
     const start = html.indexOf(`data-marathon-pack="${pack.id}"`);
     const card = html.slice(start, html.indexOf('</article>', start));

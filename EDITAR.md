@@ -3,11 +3,11 @@
 Los textos visibles, las marcas, los ritmos y las sesiones están en los archivos HTML. No hace falta modificar JavaScript para editar un entrenamiento.
 
 - `index.html`: contenido principal y todas las tablas. Busca `CONTENIDO EDITABLE: ASFALTO` o `CONTENIDO EDITABLE: TRAIL`.
-- `contacto.html`: formulario, dirección de correo, asunto y plantillas del mensaje y de su confirmación.
-- `legal.html`: aviso legal, privacidad, almacenamiento y borrador de condiciones. Los apartados pendientes se identifican con `legal-pending`; la página mantiene `noindex` hasta resolverlos y revisar el texto. `legal.css` contiene su diseño.
-- `blog.html`: presentación y listado del blog.
+- `contacto/index.html`: formulario, dirección de correo, asunto y plantillas del mensaje y de su confirmación.
+- `legal/index.html`: aviso legal, privacidad, almacenamiento y borrador de condiciones. Los apartados pendientes se identifican con `legal-pending`; la página mantiene `noindex` hasta resolverlos y revisar el texto. `legal.css` contiene su diseño.
+- `blog/index.html`: presentación y listado del blog.
 - `articulo-plantilla.html`: plantilla para crear artículos. Consulta `BLOG.md`.
-- `core.html`: tres plantillas de core y seis fichas de técnica. Edita los ejercicios, las dosis, descansos y explicaciones directamente en el HTML. `core.css` incluye el diseño de impresión A4; `core.js` solo selecciona la plantilla que se imprime. Los botones permiten guardar como PDF desde el diálogo del navegador. Las casillas se guardan en el navegador cuando el almacenamiento está disponible. El botón de reinicio permite borrarlas.
+- `core/index.html`: tres plantillas de core y seis fichas de técnica. Edita los ejercicios, las dosis, descansos y explicaciones directamente en el HTML. `core.css` incluye el diseño de impresión A4; `core.js` solo selecciona la plantilla que se imprime. Los botones permiten guardar como PDF desde el diálogo del navegador. Las casillas se guardan en el navegador cuando el almacenamiento está disponible. El botón de reinicio permite borrarlas.
 
 ## Tablas de asfalto
 

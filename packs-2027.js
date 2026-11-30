@@ -66,7 +66,7 @@ function updatePackCards() {
       link.textContent = 'PLAZO FINALIZADO';
       deadline.textContent = `Plazo finalizado el ${formatPackDate(packDeadline(pack))}.`;
     } else {
-      link.href = `contacto.html?pack=${pack.id}`;
+      link.href = `contacto/?pack=${pack.id}`;
       link.removeAttribute('aria-disabled');
       link.textContent = state === 'pending' ? 'CONSULTAR PRÓXIMA EDICIÓN ↗' : 'SOLICITAR PACK ↗';
       deadline.textContent = state === 'pending'

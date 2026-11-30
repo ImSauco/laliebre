@@ -25,7 +25,7 @@ Fecha: 7 de noviembre de 2026.
 
 ## Antes de publicar
 
-- Cerrar el borrador de `legal.html`, ya preparado con los datos del titular y enlazado desde toda la web: confirmar proveedor de correo, garantías de proveedores y política de cancelaciones; revisar jurídicamente antes de retirar `noindex`.
+- Cerrar el borrador de `legal/index.html`, ya preparado con los datos del titular y enlazado desde toda la web: confirmar proveedor de correo, garantías de proveedores y política de cancelaciones; revisar jurídicamente antes de retirar `noindex`.
 - Comprobar el envío real desde una aplicación de correo: el formulario prepara un email y requiere que el visitante lo envíe. No hay un servidor de envío ni cobro integrado.
 - Revisar en el alojamiento definitivo HTTPS, cabeceras, caché, dominio y vista previa social. Las pruebas realizadas son locales; no se ha publicado la web.
 - Esta revisión no recertifica fechas de carreras ni sustituye una auditoría legal, de seguridad o pruebas en Safari/Firefox y dispositivos físicos.

@@ -69,7 +69,7 @@ document.querySelectorAll('#gratis .table-scroll, #trail .table-scroll').forEach
   message.textContent = 'Para ver los siguientes meses, suscríbete por 29,99 € al mes';
   const contact = document.createElement('a');
   contact.className = 'btn-primary';
-  contact.href = 'contacto.html?plan=app';
+  contact.href = 'contacto/?plan=app';
   contact.textContent = 'SUSCRIBIRME ↗';
   invitation.append(message, contact);
   nextMonth.append(preview, invitation);

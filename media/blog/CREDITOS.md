@@ -12,7 +12,7 @@ Las páginas originales identifican estas fotografías como gratuitas bajo sus r
 
 Para sustituirlas:
 
-1. Cambia los archivos o sus rutas `src` en `blog-material-para-empezar-a-correr.html` y, en la portada, también en `blog.html`.
+1. Cambia los archivos o sus rutas `src` en `blog/material-para-empezar-a-correr/index.html` y, en la portada, también en `blog/index.html`.
 2. Actualiza `alt`, `width`, `height` y, si hace falta, `object-position` en `blog.css`.
 3. Revisa la imagen social `og:image` del artículo.
 4. Sustituye los créditos de los pies de foto y del bloque final por los que correspondan a las nuevas fotografías.
