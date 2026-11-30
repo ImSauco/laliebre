@@ -1094,3 +1094,37 @@ h1.hero-title{line-height:.95}
 
 .footer-legal{max-width:var(--content-width);margin:24px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;font:700 12px var(--font-accent);color:#b3bdb6}
 .footer-legal a{display:inline-flex;align-items:center;min-height:44px}
+.analytics-consent {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 1rem 1rem;
+  max-width: 32rem;
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: 1.25rem;
+  border: 1px solid #496355;
+  border-radius: 0.75rem;
+  background: #14241b;
+  color: #fff;
+  box-shadow: 0 0.5rem 2rem #0005;
+}
+.analytics-consent[hidden] { display: none; }
+.analytics-consent h2 { font-size: 1.3rem; color: inherit; }
+.analytics-consent p { margin: 0.5rem 0; }
+.analytics-consent a, .analytics-settings { color: inherit; text-decoration: underline; }
+.analytics-consent-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.analytics-consent-actions button {
+  flex: 1 0 9rem;
+  padding: 0.65rem;
+  border: 1px solid #aac6b4;
+  border-radius: 0.35rem;
+  background: #243e30;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.analytics-settings { border: 0; background: none; font: inherit; cursor: pointer; }
+.analytics-consent :focus-visible, .analytics-settings:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
