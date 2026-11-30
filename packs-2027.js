@@ -70,8 +70,8 @@ function updatePackCards() {
       link.removeAttribute('aria-disabled');
       link.textContent = state === 'pending' ? 'CONSULTAR PRÓXIMA EDICIÓN ↗' : 'SOLICITAR PACK ↗';
       deadline.textContent = state === 'pending'
-        ? 'Fecha y plazo pendientes de confirmar. Consulta informativa; contratación aún no disponible.'
-        : `Solicítalo hasta el ${formatPackDate(packDeadline(pack))}, incluido (horario de España peninsular).`;
+        ? 'Consulta la fecha de la carrera con la organización y la disponibilidad del pack con La Liebre.'
+        : `Fecha límite según el calendario indicado: ${formatPackDate(packDeadline(pack))}, incluido (horario de España peninsular).`;
     }
   });
 }

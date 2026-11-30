@@ -29,3 +29,7 @@ Fecha: 7 de noviembre de 2026.
 - Comprobar el envío real desde una aplicación de correo: el formulario prepara un email y requiere que el visitante lo envíe. No hay un servidor de envío ni cobro integrado.
 - Revisar en el alojamiento definitivo HTTPS, cabeceras, caché, dominio y vista previa social. Las pruebas realizadas son locales; no se ha publicado la web.
 - Esta revisión no recertifica fechas de carreras ni sustituye una auditoría legal, de seguridad o pruebas en Safari/Firefox y dispositivos físicos.
+
+- Definir y comunicar antes de contratar la fecha efectiva y el método de liquidación de las bajas ordinarias según las prestaciones de cada modalidad. Confirmar el teléfono de atención al cliente.
+- Documentar el papel de cada proveedor, contratos de tratamiento, ubicaciones, garantías de transferencias internacionales y conservación de registros del alojamiento.
+- Comprobar dónde se formaliza el contrato con Stripe y si resulta exigible la función de desistimiento en línea desde el 25 de enero de 2027.
