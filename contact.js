@@ -23,7 +23,7 @@ function checkPackRequest() {
     ? `El plazo del pack ${selectedMarathonPack.city} 2027 terminó el ${formatPackDate(packDeadline(selectedMarathonPack))}. Ya no se admiten solicitudes para esta oferta; puedes elegir otra modalidad.`
     : state === 'pending'
       ? 'La fecha de esta edición está pendiente de confirmar. Puedes enviar una consulta, pero el pack todavía no está disponible para contratar.'
-      : `69,99 € al mes los dos primeros meses y 39,99 € el tercero si continúas. Total por completar el pack: 179,97 €, IVA incluido. Puedes darte de baja antes del siguiente cobro, sin penalización. Plazo hasta el ${formatPackDate(packDeadline(selectedMarathonPack))}, incluido. Confirmaremos los datos y el pago por email.`;
+      : `39,99 € el tercer mes si continúas. Los dos primeros meses cuestan 69,99 € cada uno. Total por completar el pack: 179,97 €, IVA incluido. Puedes darte de baja antes del siguiente cobro, sin penalización. Plazo hasta el ${formatPackDate(packDeadline(selectedMarathonPack))}, incluido. Confirmaremos los datos y el pago por email.`;
   return state !== 'closed';
 }
 let generatedPackMessage = '';

@@ -68,7 +68,7 @@ result = contactScenario('alicante', '2026-11-06T12:00:00Z');
 assert.match(result.notice.textContent, /todavía no está disponible para contratar/);
 result = contactScenario('chicago', '2026-11-06T12:00:00Z');
 assert.equal(result.elements.plan.value, 'pack-chicago');
-assert.match(result.notice.textContent, /69,99 .*dos primeros meses.*39,99 .*tercero.*179,97/);
+assert.match(result.notice.textContent, /^39,99 .*tercer mes.*dos primeros meses.*69,99 .*179,97/);
 result = contactScenario('', '2026-11-06T12:00:00Z');
 assert.equal(result.notice.hidden, true);
 result.elements.plan.value = 'pack-barcelona';
