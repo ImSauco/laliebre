@@ -111,7 +111,7 @@
     applyPreferences();
     if (categories.every(category => typeof preferences[category.key] === 'boolean')) {
       panel.hidden = true;
-      settings.focus();
+      settings.focus({ preventScroll: true });
     }
   }
 

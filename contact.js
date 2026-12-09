@@ -1,6 +1,7 @@
 const form = document.getElementById('request-form');
 const selectedPlan = new URLSearchParams(window.location.search).get('plan');
-if (['app', 'personalizado'].includes(selectedPlan)) form.elements.plan.value = selectedPlan;
+if (['app', 'personalizado', 'fuerza'].includes(selectedPlan)) form.elements.plan.value = selectedPlan;
+if (selectedPlan === 'fuerza') form.elements.distancia.value = 'Fuerza';
 const selectedPack = new URLSearchParams(window.location.search).get('pack');
 if (MARATHON_PACKS_2027.some(pack => pack.id === selectedPack)) {
   form.elements.plan.value = `pack-${selectedPack}`;
